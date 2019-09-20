@@ -20,4 +20,4 @@ Klicke auf den "Files changed" tab um eine Übersicht über all deine Änderunge
 
 ![Screenshot of files changed tab in PR](/test-wik/test-wik.github.io/raw/master/doc-images/files-changed-tab.png)
 
-Wenn alles so aussieht, wie du es erwartest und auch die Vorschau so aussieht wie gewünscht, finde jemanden, der deine Änderungen [prüft und bestätigt](Review). 
+Wenn alles so aussieht, wie du es erwartest und auch die Vorschau so aussieht wie gewünscht, finde jemanden, der deine Änderungen [prüft und bestätigt](Review) bevor sie pin die Hauptversion übernommen](Merge) werden. 
