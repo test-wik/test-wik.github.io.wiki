@@ -2,7 +2,7 @@
 
 Sobald du [Mitglied der test-wik Gruppe](Voraussetzungen-zum-Mitmachen) bist und somit Änderungen machen kannst, kannst du irgendeine der Dateien wählen und editieren. Das geht indem du auf eine der Dateien klickst und dann oben rechts auf den Stift klickst.
 
-![Screenshot of Edit button](../doc-images/edit-button.png)
+![Screenshot of Edit button](../blob/master/doc-images/edit-button.png)
 
 Daraufhin öffnet sich ein Editor, der dir erlaubt beliebige Änderungen zu machen. 
 
