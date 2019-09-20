@@ -1,6 +1,6 @@
 Du brauchst:
 * Einen Browser
-* Ein GitHub Account
+* Einen GitHub Account
 * Mitgliedschaft in der `test-wik` Organisation
 
 ## GitHub Account
