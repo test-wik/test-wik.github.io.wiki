@@ -1,7 +1,7 @@
 Du brauchst:
 * Einen Browser
 * Einen GitHub Account
-* Mitgliedschaft in der `test-wik` Organisation
+* Mitgliedschaft in der [test-wik](https://github.com/orgs/test-wik/people) Organisation
 
 ## GitHub Account
 Registriere dich einfach [hier bei GitHub](https://github.com/join) um einen Account anzulegen. 
