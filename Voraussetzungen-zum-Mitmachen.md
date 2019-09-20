@@ -1,4 +1,5 @@
-* Browser
+Du brauchst:
+* Einen Browser
 * Ein GitHub Account
 * Mitgliedschaft in der `test-wik` Organisation
 
