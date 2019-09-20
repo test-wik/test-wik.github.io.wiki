@@ -9,4 +9,4 @@
 * [Mehrere Dateien gleichzeitig ändern](#mehrere-dateien-gleichzeitig-ändern)
 * [Neue Seiten anlegen](#neue-seiten-anlegen)
 * [Bilder hinzufügen](#bilder-hinzufügen)
-* [Markdown](#markdown)
+* [Markdown](Markdown)
