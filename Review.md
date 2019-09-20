@@ -1,0 +1,3 @@
+Außerdem sehen jetzt alle anderen welche Änderungen du vorschlägst. Sie können sich die Änderungen an den Dateien ansehen und auch die Vorschau. Dieser Prozess der Prüfung durch eine(n) Andere(n) nennt sich "Review". Und wenn sie damit einverstanden sind, können sie deinen Pull Request "bestätigen".
+
+Du brauchst mindestens eine Bestätigung von einem anderen Mitglied der Gruppe, um deine Änderungen in die Hauptversion (und damit die aktuelle Website) zu übernehmen.
