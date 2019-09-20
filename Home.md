@@ -1,4 +1,4 @@
-* [Voraussetzungen zum Mitmachen](#voraussetzungen-zum-mitmachen)
+* [Voraussetzungen zum Mitmachen](Voraussetzungen-zum-Mitmachen)
 * [Änderungen machen](#änderungen-machen)
 * [Mehrere Dateien gleichzeitig ändern](#mehrere-dateien-gleichzeitig-ändern)
 * [Neue Seiten anlegen](#neue-seiten-anlegen)
