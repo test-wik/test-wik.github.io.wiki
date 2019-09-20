@@ -1,6 +1,3 @@
-* [Voraussetzungen zum Mitmachen](Voraussetzungen-zum-Mitmachen)
-* [Deine-erste-Änderung-der-Website](Deine-erste-Änderung-der-Website)
-* [Mehrere Dateien gleichzeitig ändern](#mehrere-dateien-gleichzeitig-ändern)
-* [Neue Seiten anlegen](#neue-seiten-anlegen)
-* [Bilder hinzufügen](#bilder-hinzufügen)
-* [Markdown](#markdown)
+Sobald du die [Voraussetzungen zum Mitmachen](Voraussetzungen-zum-Mitmachen) erfüllst, kannst du [deine erste Änderung and der Website](Deine-erste-Änderung-der-Website) machen. Das kann das korrigieren eines Tippfehlers, verbessern eines Textes oder ähnliches sein. 
+
+Sobald du bereit für größere/komplexere Änderungen bist schau dir an, wie du [mehrere Seiten gleichzeitig ändern kannst](mehrereSeiten). Oder [neue Seiten](neueSeiten) für die Website anlegen. Oder [einen Blogpost schreiben](blogpost). Auch [Bilder hinzufügen](Bilder-hinzufügen) könnte interessant sein.
