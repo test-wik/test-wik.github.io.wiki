@@ -1,6 +1,6 @@
 * [Voraussetzungen zum Mitmachen](Voraussetzungen-zum-Mitmachen)
 * [Deine-erste-Änderung-der-Website](Deine-erste-Änderung-der-Website)
-  * Editor
+  * [Editor](Editor)
   * Branches, Commits
   * Pull Request
   * Vorschau
