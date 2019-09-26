@@ -1,4 +1,4 @@
-Zum einen wird ein Bot gestartet, der die Website neuberechnet mit deinen Änderungen. Der Bot wird nach der Fertigstellung einen Kommentar mit einem Link zur Vorschau deiner Änderungen zu deinem Pull Request schreiben. 
+Zum einen wird ein Bot (ein "Roboter-Programm") gestartet, der die Website neuberechnet mit deinen Änderungen. Der Bot wird nach der Fertigstellung einen Kommentar mit einem Link zur Vorschau deiner Änderungen zu deinem Pull Request schreiben. 
 
 ![Screenshot of Preview Link](/test-wik/test-wik.github.io/raw/master/doc-images/preview-link.png)
 
