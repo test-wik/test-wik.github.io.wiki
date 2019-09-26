@@ -4,3 +4,5 @@ Um die Website zu ändern musst du zuerst [den Editor](Editor) benutzen um eine 
 Mit dem Übernehmen der Änderungen in die Hauptversion wird die Website aktualisiert. Dies kann ein paar Minuten dauern. Die aktuelle Version der Website findest du unter http://test-wik.github.io.
 
 Das alles mag sich nach recht viel Aufwand und vielen doppelten Schritten anfühlen. Es macht etwas mehr Sinn, wenn man mehrere Dateien gleichzeitig ändert.
+
+[Probier's doch einfach mal aus](Editor).
