@@ -15,4 +15,4 @@ Die Art und Weise wie du Formatierungen beschreibst nennt sich [Markdown](#markd
 
 ![Screenshot of Preview Changes Mode](/test-wik/test-wik.github.io/raw/master/doc-images/preview-changes.png)
 
-Wenn du mit deinen Änderungen zufrieden bist, kannst du eine neue "Variante" speichern. Eine Variante heißt im GitHub Sprech "branch", da es verschiedene "Verzweigungen" der Hauptversion sind. Um eine neue Version einer Variante zu speichern, "commit"et man sie. 
+Wenn du mit deinen Änderungen zufrieden bist, kannst du eine neue "Variante" speichern. Eine Variante heißt im GitHub Sprech "branch", da es verschiedene "Verzweigungen" der Hauptversion sind. Um eine neue Version einer Variante zu speichern, ["commit"et man sie](Commits-und-Branches). 
