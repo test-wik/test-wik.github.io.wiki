@@ -7,6 +7,6 @@
   * [Review](Review)
   * [Merge](Merge)
 * [Mehrere Dateien gleichzeitig ändern](Mehrere-Dateien-gleichzeitig-ändern)
-* [Neue Seiten anlegen](#neue-seiten-anlegen)
+* [Neue Seiten anlegen](Neue-Seiten-anlegen)
 * [Bilder hinzufügen](#bilder-hinzufügen)
 * [Markdown](Markdown)
