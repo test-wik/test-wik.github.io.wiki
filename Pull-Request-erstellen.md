@@ -8,4 +8,6 @@ Du kannst deine Variante auch noch weiter editieren ohne einen Pull-Request zu e
 
 Lass dich nicht von etwaigen roten ❌ oder so irritieren, es ist alles in Ordnung, darum kümmern wir uns gleich.
 
+Falls jemand in der Zwischenzeit auch Änderungen gemacht hat, musst du evtl. den [Branch updaten](Branch-updaten).
+
 Nun passieren zwei Dinge. 
