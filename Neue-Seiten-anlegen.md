@@ -1,1 +1,1 @@
-Eine neue Seite
+Um eine neue Seite auf der Website anzulegen, die auch im Menü auftaucht, erstelle einfach eine neue Datei direkt auf der obersten Ebene des Repository. Der Dateiname sollte relativ kurz sein und keine Leerzeichen, Sonderzeichen oder Umlaute enthalten und auf `.md` enden. 
