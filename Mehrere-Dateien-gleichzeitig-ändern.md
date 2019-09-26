@@ -12,7 +12,7 @@ Wähle nun die nächste Datei aus, die du ändern möchtest und [editiere sie mi
 
 ![Screenshot of Commit Box](/test-wik/test-wik.github.io/raw/master/doc-images/commit-to-same-branch.png)
 
-Nutze diese Vorauswahl so, dadurch wird deine existierende Variante, für die schon ein Pull Request besteht, aktualisiert und du erstellst nicht eine neue Variante. Sobald du die weiteren Änderungen "committed" hast, gehe zurück zu deinem Pull Request. Du solltest sehen, dass die verschiedenen Änderungsschritte die du gemacht hast alle dort auftauchen und auch eine Vorschau für jede der Versionen erstellt wurde. 
+Nutze diese Vorauswahl so, dadurch wird deine existierende Variante, für die schon ein Pull Request besteht, aktualisiert und du erstellst nicht eine neue Variante. Sobald du die weiteren Änderungen "committed" hast, gehe zurück zu deinem Pull Request (Schaue dazu in dir ["Pull Requests" Übersicht](../../pulls)). Du solltest sehen, dass die verschiedenen Änderungsschritte die du gemacht hast alle dort auftauchen und auch eine Vorschau für jede der Versionen erstellt wurde. 
 
 ![Screenshot of multiple commits in PR](/test-wik/test-wik.github.io/raw/master/doc-images/multiple-commits-in-pr.png)
 
