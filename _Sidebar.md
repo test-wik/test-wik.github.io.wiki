@@ -1,5 +1,5 @@
 * [Voraussetzungen zum Mitmachen](Voraussetzungen-zum-Mitmachen)
-* [Deine-erste-Änderung-der-Website](Deine-erste-Änderung-der-Website)
+* [Deine erste Änderung der Website](Deine-erste-Änderung-der-Website)
   * [Editor](Editor)
   * [Branches, Commits](Commits-und-Branches)
   * [Pull Request erstellen](Pull-Request-erstellen)
