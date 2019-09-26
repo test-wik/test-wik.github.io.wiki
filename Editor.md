@@ -6,6 +6,8 @@ Daraufhin öffnet sich ein Editor, der dir erlaubt beliebige Änderungen zu mach
 
 ![Screenshot of Editor](/test-wik/test-wik.github.io/raw/master/doc-images/editing-file.png)
 
+Probiere es einfach einmal aus, indem du zurück zur [Dateiübersicht](/) gehst und dort eine der Dateien auswählst. Alle Dateien die auf `.md` enden gehören zu einer der Unterseiten der Webseite, versuche doch mal eine von  diesen zu ändern, z.B. `index.md` oder `about.md`.
+
 Probiere ruhig etwas herum, du kannst nichts kaputt machen, denn
 
 1. werden deine Änderungen in einer separaten Version gespeichert, die nicht die Hauptversion ist
