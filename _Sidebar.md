@@ -4,6 +4,7 @@
   * [Branches, Commits](Commits-und-Branches)
   * [Pull Request erstellen](Pull-Request-erstellen)
   * [Vorschau](Vorschau)
+  * [(Evtl.: Branch updaten](Branch-updaten)
   * [Review](Review)
   * [Merge](Merge)
 * [Mehrere Dateien gleichzeitig ändern](Mehrere-Dateien-gleichzeitig-ändern)
