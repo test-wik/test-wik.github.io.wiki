@@ -8,7 +8,7 @@ Klicke auf den Branch-Namen (in unserem Beispiel `gendern`). Du solltest nun wie
 
 ![Screenshot of selected branch `gendern`](/test-wik/test-wik.github.io/raw/master/doc-images/selected-branch.png)
 
-Wähle nun die nächste Datei aus, die du ändern möchtest und [editiere sie mit Hilfe des Web-Editors](Editor) oder füge eine neue Seite hinzu oder mache weitere Änderungen die du brauchst. Unter dem Editor siehst du nun dass unteren Bereich die Option "Commit directly to the `mein-branch` branch" vorausgewählt ist. 
+Wähle nun die nächste Datei aus, die du ändern möchtest und [editiere sie mit Hilfe des Web-Editors](Editor) oder füge eine neue Seite hinzu oder mache weitere Änderungen die du brauchst. Unter dem Editor siehst du nun dass im unteren Bereich die Option "Commit directly to the `mein-branch` branch" vorausgewählt ist. 
 
 ![Screenshot of Commit Box](/test-wik/test-wik.github.io/raw/master/doc-images/commit-to-same-branch.png)
 
