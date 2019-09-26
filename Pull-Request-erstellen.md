@@ -6,4 +6,6 @@ Beschreibe hier nochmal kurz deine Änderungen. (Wenn du nur einen "Commit" vorh
 
 Du kannst deine Variante auch noch weiter editieren ohne einen Pull-Request zu erstellen, ein Pull-Request hat aber den Vorteil, dass eine Vorschau der Website für dich erstellt wird. Klicke daher nun auf den "Create pull request" button. Das Ergebnis sollte etwas so aussehen: https://github.com/test-wik/test-wik.github.io/pull/17 
 
+Lass dich nicht von etwaigen roten ❌ oder so irritieren, es ist alles in Ordnung, darum kümmern wir uns gleich.
+
 Nun passieren zwei Dinge. 
