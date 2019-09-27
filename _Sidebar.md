@@ -10,5 +10,5 @@
 * [Mehrere Dateien gleichzeitig ändern](Mehrere-Dateien-gleichzeitig-ändern)
 * [Neue Seiten anlegen](Neue-Seiten-anlegen)
 * [Blogpost schreiben](Blogpost-schreiben)
-* [Bilder hinzufügen](#bilder-hinzufügen)
+* [Bilder hinzufügen](Bilder-hinzufügen)
 * [Markdown](Markdown)
