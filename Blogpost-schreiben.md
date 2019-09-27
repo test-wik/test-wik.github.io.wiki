@@ -1,1 +1,1 @@
-Um einen neuen Blogpost zu erstellen, erstelle eine neue Datei im Ordner [`_posts`](_posts). 
+Um einen neuen Blogpost zu erstellen, erstelle eine neue Datei im Ordner [`_posts`](../_posts). 
